@@ -1,48 +1,35 @@
-# 🇧🇩 Freedom Fighter Quota Checker — Easy CV BD | মুক্তিযোদ্ধা কোটা চেকার
+# মুক্তিযোদ্ধা কোটা ও বয়সসীমা যাচাই — Freedom Fighter Quota Guide Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+সরকারি চাকরিতে **মুক্তিযোদ্ধা কোটা** নিয়ে সবচেয়ে বেশি প্রশ্ন থাকে দুটি — আমি কি যোগ্য, আর বয়সসীমায় কতটা ছাড় পাব? Easy CV BD-এর এই গাইডে সম্পর্ক, সনদ ও বিজ্ঞপ্তির তারিখ অনুযায়ী নিজের অবস্থা যাচাই করে প্রয়োজনীয় কাগজপত্রের তালিকা জানা যায়।
 
-**Check freedom-fighter (FF) quota eligibility guidance** for Bangladesh govt jobs/admission with the Easy CV BD tool. Guide only — always verify the official circular/rules.
+👉 **[কোটা ও বয়সসীমা যাচাই করুন](https://easycvbd.com/tools/freedom-fighter-quota.php)**
 
-**Easy CV BD টুল দিয়ে বাংলাদেশে সরকারি চাকরি/ভর্তির মুক্তিযোদ্ধা (FF) কোটা যোগ্যতার গাইড যাচাই করুন।** শুধু গাইড — সবসময় অফিসিয়াল বিজ্ঞপ্তি/নিয়ম যাচাই করুন।
+## যাচাইয়ে যা যা দিতে হয়
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **সম্পর্ক** — মুক্তিযোদ্ধা নিজে, সন্তান, নাতি-নাতনি বা অন্যান্য
+- **মুক্তিযোদ্ধার তথ্য** — নাম, মুক্তিবার্তা নম্বর ও গেজেট নম্বর (জানা থাকলে)
+- **সনদের অবস্থা** — গেজেট, সাময়িক সনদ, লাল মুক্তিবার্তা, ডিজিটাল সনদ বা স্মার্ট কার্ড আছে কিনা
+- **আবেদনকারীর জন্ম তারিখ** — বয়স হিসাবের জন্য
+- **বিজ্ঞপ্তির তারিখ** — কোন তারিখে বয়স গণনা হবে তা নির্ধারণে
 
-## 🔗 Links / লিংক
+## ফলাফলে যা পাবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/freedom-fighter-quota.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+বিজ্ঞপ্তির তারিখে আপনার **বয়স (বছর-মাস-দিন)**, সাধারণ বয়সসীমা ও কোটার ক্ষেত্রে প্রযোজ্য **বয়স ছাড়** — একসঙ্গে দেখে আবেদনের যোগ্যতা সম্পর্কে ধারণা পাওয়া যায়। সঙ্গে আবেদনের জন্য প্রয়োজনীয় **কাগজপত্রের চেকলিস্ট**ও থাকে।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে ব্যবহার করবেন
 
-| English | বাংলা |
-|---|---|
-| FF quota eligibility guidance | মুক্তিযোদ্ধা কোটা যোগ্যতা গাইড |
-| For govt job & admission applicants | সরকারি চাকরি ও ভর্তি প্রার্থীদের জন্য |
-| Simple check in browser | ব্রাউজারে সহজ যাচাই |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. সম্পর্ক ও সনদের তথ্য বেছে নিন।
+2. জন্ম তারিখ ও বিজ্ঞপ্তির তারিখ দিন।
+3. **যোগ্যতা যাচাই করুন** চেপে ফলাফল ও কাগজপত্রের তালিকা দেখুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 📝 Enter your quota-related details. / কোটা সংক্রান্ত তথ্য দিন।
-3. ✅ Check guidance, then verify official circular. / গাইড দেখে অফিসিয়াল বিজ্ঞপ্তি যাচাই করুন।
+**চূড়ান্ত সিদ্ধান্ত কি এখান থেকে পাওয়া যাবে?**
+না, এটি নির্দেশনা মাত্র — প্রতিটি বিজ্ঞপ্তির শর্ত ও সরকারি নিয়মই চূড়ান্ত। আবেদনের আগে বিজ্ঞপ্তি ভালো করে পড়ুন।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**বয়স হিসাব আলাদাভাবে লাগবে?**
+[Job Age Calculator](https://easycvbd.com/tools/job-age-calculator.php) দিয়ে যেকোনো তারিখে বয়স বের করুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`freedom fighter quota checker` · `ff quota bangladesh` · `মুক্তিযোদ্ধা কোটা চেকার` · `মুক্তিযোদ্ধা কোটা যোগ্যতা` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Official decision? | অফিসিয়াল সিদ্ধান্ত কি? | ⚠️ No, guide only; official circular is final. / না, শুধু গাইড; অফিসিয়াল বিজ্ঞপ্তিই চূড়ান্ত। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — সরকারি চাকরির গাইড, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
